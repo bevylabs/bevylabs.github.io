@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free SPSV Test Practice Questions with Answers (Ireland, 2026)</title>
+<meta name="description" content="20 free practice questions with answers for the SPSV Driver Entry Test in Ireland (taxi, hackney, limousine): Industry Knowledge and Dublin Area Knowledge, the test format and how to prepare.">
+<link rel="canonical" href="https://bevylabs.github.io/spsv/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free SPSV test practice questions with answers">
+<meta property="og:description" content="Try 20 SPSV Driver Entry Test questions for taxi, hackney and limousine drivers in Ireland, from both modules.">
+<meta property="og:url" content="https://bevylabs.github.io/spsv/">
+<link rel="icon" href="../favicon.png">
+<style>
+:root {
+  --bg: #f6f7f6; --card: #ffffff; --ink: #1f2a29; --muted: #5b6b69; --line: #d9e0de;
+  --brand: #15803d; --brand-ink: #ffffff; --soft: #e7f6ec; --good: #15803d; --good-bg: #e7f6ec;
+  --bad: #b42318; --bad-bg: #fdecea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111615; --card: #1a201f; --ink: #e6efed; --muted: #9db0ad; --line: #2c3634;
+    --brand: #4ade80; --brand-ink: #06210f; --soft: #16301f; --good: #5fd28a; --good-bg: #16301f;
+    --bad: #ff8a80; --bad-bg: #3a1c1a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 0 16px 64px; }
+a { color: var(--brand); }
+header.hero { padding: 40px 0 8px; }
+.eyebrow { color: var(--brand); font-weight: 700; letter-spacing: .02em; margin: 0; }
+h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; margin: 8px 0 12px; }
+h2 { font-size: 24px; line-height: 1.25; margin: 48px 0 12px; }
+.lead { font-size: 19px; color: var(--muted); margin: 0 0 20px; }
+.cta { display: inline-block; background: var(--brand); color: var(--brand-ink); text-decoration: none;
+  font-weight: 700; padding: 12px 20px; border-radius: 12px; }
+.cta:hover { filter: brightness(1.08); }
+.small { font-size: 14px; color: var(--muted); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; padding: 0;
+  list-style: none; margin: 20px 0; }
+.facts li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.facts b { display: block; font-size: 22px; }
+.toolbar { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: 10px 0; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; }
+.toolbar label { font-size: 15px; color: var(--muted); }
+select { font: inherit; font-size: 15px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); }
+#score { font-weight: 700; }
+.q { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin: 16px 0; }
+.meta { margin: 0; font-size: 14px; color: var(--muted); }
+.q h3 { font-size: 19px; line-height: 1.4; margin: 6px 0 12px; }
+.gap { color: var(--brand); font-weight: 700; }
+.opts { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.opt { width: 100%; display: flex; gap: 12px; align-items: flex-start; text-align: left; font: inherit;
+  color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px 12px; cursor: pointer; }
+.opt:hover:not(:disabled) { border-color: var(--brand); }
+.opt:disabled { cursor: default; }
+.opt.picked { border-color: var(--brand); background: var(--soft); }
+.key { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--soft); color: var(--brand); font-weight: 700; font-size: 14px; }
+.opt.right { background: var(--good-bg); border-color: var(--good); }
+.opt.right .key { background: var(--good); color: var(--card); }
+.opt.wrong { background: var(--bad-bg); border-color: var(--bad); }
+.opt.wrong .key { background: var(--bad); color: var(--card); }
+.ans { margin-top: 12px; }
+.ans summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+.ans .right { margin: 10px 0 4px; }
+.expl { margin: 4px 0; }
+.expl[dir="rtl"] { text-align: right; font-size: 19px; }
+.panel { background: var(--soft); border-radius: 16px; padding: 20px; margin: 24px 0; }
+.panel h2 { margin-top: 0; }
+.panel ul { padding-left: 20px; }
+.faq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq p { margin: 8px 0 0; }
+ol.sections { columns: 2; column-gap: 24px; padding-left: 22px; }
+@media (max-width: 480px) { ol.sections { columns: 1; } }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the SPSV Driver Entry Test?", "acceptedAnswer": {"@type": "Answer", "text": "It is the test you pass to get a small public service vehicle (SPSV) driver licence in Ireland, for driving a taxi, hackney or limousine. It is run for the National Transport Authority (NTA) and has two modules: Industry Knowledge and Area Knowledge."}}, {"@type": "Question", "name": "What is the SPSV test format?", "acceptedAnswer": {"@type": "Answer", "text": "It is taken on a computer at an NTA test centre and costs €90. The Industry Knowledge module has 54 questions in 54 minutes, and the Area Knowledge module has 36 questions in 36 minutes on the county you choose when booking. You need 75% on each module. Questions are multiple choice, and some ask you to choose two correct answers."}}, {"@type": "Question", "name": "How many people pass the SPSV test?", "acceptedAnswer": {"@type": "Answer", "text": "Not many. The Irish Examiner reported NTA figures showing that only about 27% of full tests were passed in 2025. Practising with timed mock tests and going back over your wrong answers makes a real difference."}}, {"@type": "Question", "name": "What happens if I fail one module?", "acceptedAnswer": {"@type": "Answer", "text": "You only resit the module you failed, within 12 months. Check the NTA's current rules when you book."}}, {"@type": "Question", "name": "What does the Area Knowledge module ask about?", "acceptedAnswer": {"@type": "Answer", "text": "Main streets and one-way systems, motorways and routes between towns, districts, hotels, hospitals, transport hubs, landmarks, sports and entertainment venues, colleges and shopping centres in the county you chose. The SPSV Test Ireland app covers Dublin."}}, {"@type": "Question", "name": "Is there an SPSV practice app without a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. SPSV Test Ireland: Taxi Prep (by BevyLabs, Android) is free to try with 30 Industry Knowledge questions and a full mock test. One payment of €9.99 unlocks all 809 questions and unlimited mocks for both modules. No subscription, no ads, and it works offline."}}, {"@type": "Question", "name": "Is this page or the app official NTA material?", "acceptedAnswer": {"@type": "Answer", "text": "No. BevyLabs is independent and is not affiliated with, endorsed by or connected to the National Transport Authority (NTA). All questions are written by us. Always study the NTA's official SPSV manual too."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SPSV Test Ireland: Taxi Prep", "operatingSystem": "Android", "applicationCategory": "EducationalApplication", "url": "https://play.google.com/store/apps/details?id=com.bevylabs.spsv_prep", "installUrl": "https://play.google.com/store/apps/details?id=com.bevylabs.spsv_prep", "description": "SPSV Driver Entry Test practice for taxi, hackney and limousine drivers in Ireland: 809 questions for Industry Knowledge and Dublin Area Knowledge, with timed mocks in the real format. Free to try; one-time €9.99 unlock, no subscription.", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Free version"}, {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "name": "Full unlock (one-time)"}], "publisher": {"@type": "Organization", "name": "BevyLabs", "url": "https://bevylabs.github.io/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Quiz", "name": "Free SPSV Driver Entry Test practice questions", "about": "Ireland SPSV Driver Entry Test (NTA)", "educationalLevel": "Ireland SPSV driver licence applicants", "hasPart": [{"@type": "Question", "name": "Which two of these are SPSV categories? Choose two.", "acceptedAnswer": {"@type": "Answer", "text": "Limousine; Local area hackney"}}, {"@type": "Question", "name": "A taxi is driving slowly along a street, free to be hailed by anyone. What is this called?", "acceptedAnswer": {"@type": "Answer", "text": "Plying for hire"}}, {"@type": "Question", "name": "Which applicants are excused from the SPSV Driver Entry Test?", "acceptedAnswer": {"@type": "Answer", "text": "Applicants for a local area hackney driver licence"}}, {"@type": "Question", "name": "Your application includes a signed promise about driving hours. What is the limit on any three days in a row?", "acceptedAnswer": {"@type": "Answer", "text": "11 hours"}}, {"@type": "Question", "name": "What is the minimum luggage capacity of an SPSV?", "acceptedAnswer": {"@type": "Answer", "text": "420 litres"}}, {"@type": "Question", "name": "Can you sell your SPSV vehicle licence to another person?", "acceptedAnswer": {"@type": "Answer", "text": "No, a vehicle licence can't be sold"}}, {"@type": "Question", "name": "What colour is the centre of a taxi's licence disc?", "acceptedAnswer": {"@type": "Answer", "text": "Yellow"}}, {"@type": "Question", "name": "A passenger hails your taxi on the street. When may you start the taximeter?", "acceptedAnswer": {"@type": "Answer", "text": "As soon as you agree to take them, even before helping with bags"}}, {"@type": "Question", "name": "You agreed a €20 fare for a taxi trip, but the meter shows €24. What can you charge?", "acceptedAnswer": {"@type": "Answer", "text": "€20"}}, {"@type": "Question", "name": "A passenger makes your car so dirty it must come off the road for cleaning. What can they be charged?", "acceptedAnswer": {"@type": "Answer", "text": "A soiling charge"}}, {"@type": "Question", "name": "At the end of a journey, the customer pays and is due 20 cent change. What should you do?", "acceptedAnswer": {"@type": "Answer", "text": "Always give the correct change, even a small amount"}}, {"@type": "Question", "name": "To get or renew any SPSV licence, what must you prove about your tax?", "acceptedAnswer": {"@type": "Answer", "text": "That you are tax compliant with Revenue"}}, {"@type": "Question", "name": "On a short break, which two things does the manual recommend? Choose two.", "acceptedAnswer": {"@type": "Answer", "text": "Get some fresh air; Stretch your legs"}}, {"@type": "Question", "name": "You pay the fixed charge for using a mobile phone while driving. How many penalty points do you get?", "acceptedAnswer": {"@type": "Answer", "text": "3"}}, {"@type": "Question", "name": "Capel Street crosses the Liffey on which bridge?", "acceptedAnswer": {"@type": "Answer", "text": "Grattan Bridge"}}, {"@type": "Question", "name": "Which motorway leaves the M50 at Finglas and runs north to Ashbourne?", "acceptedAnswer": {"@type": "Answer", "text": "M2"}}, {"@type": "Question", "name": "On which road is the Coombe maternity hospital?", "acceptedAnswer": {"@type": "Answer", "text": "Cork Street"}}, {"@type": "Question", "name": "Trains to Cork, Limerick, Galway and Waterford leave from which Dublin station?", "acceptedAnswer": {"@type": "Answer", "text": "Heuston"}}, {"@type": "Question", "name": "Which two DART stations are next to Dún Laoghaire? Choose two.", "acceptedAnswer": {"@type": "Answer", "text": "Salthill & Monkstown; Sandycove & Glasthule"}}, {"@type": "Question", "name": "On which street is the Aviva Stadium?", "acceptedAnswer": {"@type": "Answer", "text": "Lansdowne Road"}}]}</script>
+</head>
+<body>
+<main>
+<header class="hero">
+  <p class="eyebrow">SPSV Driver Entry Test · Ireland taxi, hackney and limousine</p>
+  <h1>Free SPSV test practice questions with answers</h1>
+  <p class="lead">20 questions like the real SPSV Driver Entry Test, from both the Industry Knowledge and the Dublin Area Knowledge modules, each with a clear explanation. Tap an answer to check it.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.bevylabs.spsv_prep">Get all 809 questions on Android</a>
+  <p class="small">From the SPSV Test Ireland app by BevyLabs. Free to try, then €9.99 once. No subscription.</p>
+</header>
+
+<ul class="facts" aria-label="The test at a glance"><li><b>54 in 54 min</b>Industry Knowledge module</li><li><b>36 in 36 min</b>Area Knowledge module</li><li><b>75%</b>needed to pass each module</li><li><b>27%</b>of full tests passed in 2025</li></ul>
+<p class="small">Pass rate from <a href="https://www.irishexaminer.com/news/arid-41872188.html">the Irish Examiner's report of NTA figures</a>. Check the NTA's own SPSV pages before your test.</p>
+
+<h2 id="questions">SPSV test practice questions</h2>
+<div class="toolbar">
+  <span></span>
+  <span id="score" aria-live="polite">0 of 20 answered</span>
+</div>
+
+<article class="q" id="q1" data-answer="1,3">
+  <p class="meta">Question 1 · The SPSV industry · Choose two</p>
+  <h3>Which two of these are SPSV categories? Choose two.</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Minibus</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Limousine</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Coach</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Local area hackney</span></button></li><li><button type="button" class="opt" data-i="4"><span class="key">E</span><span>Rental car</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B and D.</strong> Limousine; Local area hackney</p>
+    <p class="expl" lang="en" data-lang="en">Limousines and local area hackneys are two of the six SPSV categories. Minibuses, coaches and rental cars are not SPSVs.</p>
+  </details>
+</article>
+<article class="q" id="q2" data-answer="1">
+  <p class="meta">Question 2 · The SPSV industry · Multiple choice</p>
+  <h3>A taxi is driving slowly along a street, free to be hailed by anyone. What is this called?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Standing for hire</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Plying for hire</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>A pre-booked journey</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Dispatching</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> Plying for hire</p>
+    <p class="expl" lang="en" data-lang="en">Plying for hire is being available for hire in a public area, so passengers can hail the moving taxi or get in at a rank.</p>
+  </details>
+</article>
+<article class="q" id="q3" data-answer="1">
+  <p class="meta">Question 3 · Driver licensing · Multiple choice</p>
+  <h3>Which applicants are excused from the SPSV Driver Entry Test?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Limousine drivers</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Applicants for a local area hackney driver licence</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Drivers who already hold a UK taxi licence</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Wheelchair accessible hackney drivers</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> Applicants for a local area hackney driver licence</p>
+    <p class="expl" lang="en" data-lang="en">Applicants for a local area hackney driver licence don&#x27;t have to sit the Driver Entry Test. Everyone else does.</p>
+  </details>
+</article>
+<article class="q" id="q4" data-answer="2">
+  <p class="meta">Question 4 · Driver licensing · Multiple choice</p>
+  <h3>Your application includes a signed promise about driving hours. What is the limit on any three days in a row?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>8 hours</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>10 hours</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>11 hours</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>12 hours</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> 11 hours</p>
+    <p class="expl" lang="en" data-lang="en">You promise to drive an SPSV for no more than 11 hours on any three consecutive days.</p>
+  </details>
+</article>
+<article class="q" id="q5" data-answer="2">
+  <p class="meta">Question 5 · Choosing a vehicle · Multiple choice</p>
+  <h3>What is the minimum luggage capacity of an SPSV?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>300 litres</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>350 litres</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>420 litres</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>500 litres</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> 420 litres</p>
+    <p class="expl" lang="en" data-lang="en">The luggage area must hold at least 420 litres and fit a folded wheelchair.</p>
+  </details>
+</article>
+<article class="q" id="q6" data-answer="2">
+  <p class="meta">Question 6 · Vehicle licensing · Multiple choice</p>
+  <h3>Can you sell your SPSV vehicle licence to another person?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Yes, at any time</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Yes, with NTA approval</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>No, a vehicle licence can&#x27;t be sold</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Only to a family member</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> No, a vehicle licence can&#x27;t be sold</p>
+    <p class="expl" lang="en" data-lang="en">A vehicle licence can&#x27;t be sold or transferred. Ownership can only change when the holder dies and a nominated person takes over.</p>
+  </details>
+</article>
+<article class="q" id="q7" data-answer="0">
+  <p class="meta">Question 7 · Working as an operator · Multiple choice</p>
+  <h3>What colour is the centre of a taxi&#x27;s licence disc?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Yellow</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Blue</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Silver</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Green</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: A.</strong> Yellow</p>
+    <p class="expl" lang="en" data-lang="en">Every disc has a green outer ring. The centre is yellow for taxis, blue for hackneys and silver for limousines.</p>
+  </details>
+</article>
+<article class="q" id="q8" data-answer="1">
+  <p class="meta">Question 8 · Fares · Multiple choice</p>
+  <h3>A passenger hails your taxi on the street. When may you start the taximeter?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Only when you start driving</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>As soon as you agree to take them, even before helping with bags</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Only after the first 500 metres</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>When they close the door</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> As soon as you agree to take them, even before helping with bags</p>
+    <p class="expl" lang="en" data-lang="en">For a hail or rank hire, the trip begins the moment you agree to the job, so the meter can go on before you load any bags.</p>
+  </details>
+</article>
+<article class="q" id="q9" data-answer="1">
+  <p class="meta">Question 9 · Fares · Multiple choice</p>
+  <h3>You agreed a €20 fare for a taxi trip, but the meter shows €24. What can you charge?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>€24</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>€20</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>€22</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>€24 plus tolls</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> €20</p>
+    <p class="expl" lang="en" data-lang="en">When the price you agreed is lower than the meter, the agreed price is all you may charge.</p>
+  </details>
+</article>
+<article class="q" id="q10" data-answer="1">
+  <p class="meta">Question 10 · Customer service · Multiple choice</p>
+  <h3>A passenger makes your car so dirty it must come off the road for cleaning. What can they be charged?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Nothing</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>A soiling charge</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>A booking fee</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Double the fare</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> A soiling charge</p>
+    <p class="expl" lang="en" data-lang="en">If a passenger leaves the car needing to be withdrawn from service for cleaning or repair, they pay a soiling charge.</p>
+  </details>
+</article>
+<article class="q" id="q11" data-answer="1">
+  <p class="meta">Question 11 · Customer service · Multiple choice</p>
+  <h3>At the end of a journey, the customer pays and is due 20 cent change. What should you do?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Keep it as a tip</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Always give the correct change, even a small amount</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Round up the fare</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Ask if they want it</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> Always give the correct change, even a small amount</p>
+    <p class="expl" lang="en" data-lang="en">Always give the correct change, even if it&#x27;s a small amount.</p>
+  </details>
+</article>
+<article class="q" id="q12" data-answer="1">
+  <p class="meta">Question 12 · Your SPSV business · Multiple choice</p>
+  <h3>To get or renew any SPSV licence, what must you prove about your tax?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>That you pay no tax</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>That you are tax compliant with Revenue</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>That you have a tax refund</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>That you are VAT registered</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> That you are tax compliant with Revenue</p>
+    <p class="expl" lang="en" data-lang="en">Any SPSV licence (vehicle, driver or dispatch operator) needs your tax affairs to be up to date with Revenue.</p>
+  </details>
+</article>
+<article class="q" id="q13" data-answer="0,2">
+  <p class="meta">Question 13 · Staying safe · Choose two</p>
+  <h3>On a short break, which two things does the manual recommend? Choose two.</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Get some fresh air</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Drink an energy drink</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Stretch your legs</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Check your phone while driving</span></button></li><li><button type="button" class="opt" data-i="4"><span class="key">E</span><span>Skip meals</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: A and C.</strong> Get some fresh air; Stretch your legs</p>
+    <p class="expl" lang="en" data-lang="en">On a short break, rest if you can, get fresh air and stretch your legs.</p>
+  </details>
+</article>
+<article class="q" id="q14" data-answer="2">
+  <p class="meta">Question 14 · Staying safe · Multiple choice</p>
+  <h3>You pay the fixed charge for using a mobile phone while driving. How many penalty points do you get?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>1</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>2</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>3</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>5</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> 3</p>
+    <p class="expl" lang="en" data-lang="en">Paying the fixed charge brings 3 penalty points. Going to court and losing means 5 points and as much as €2,000.</p>
+  </details>
+</article>
+<article class="q" id="q15" data-answer="0">
+  <p class="meta">Question 15 · Dublin city centre streets · Multiple choice</p>
+  <h3>Capel Street crosses the Liffey on which bridge?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Grattan Bridge</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Father Mathew Bridge</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Mellows Bridge</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>O&#x27;Donovan Rossa Bridge</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: A.</strong> Grattan Bridge</p>
+    <p class="expl" lang="en" data-lang="en">Grattan Bridge (often called Capel Street Bridge) links Capel Street with Parliament Street.</p>
+  </details>
+</article>
+<article class="q" id="q16" data-answer="1">
+  <p class="meta">Question 16 · Dublin districts and routes · Multiple choice</p>
+  <h3>Which motorway leaves the M50 at Finglas and runs north to Ashbourne?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>M3</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>M2</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>M11</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>M1</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> M2</p>
+    <p class="expl" lang="en" data-lang="en">The M2 runs from the M50 near Finglas to Ashbourne in County Meath, where it continues as the N2 towards Slane and Monaghan.</p>
+  </details>
+</article>
+<article class="q" id="q17" data-answer="3">
+  <p class="meta">Question 17 · Dublin hospitals · Multiple choice</p>
+  <h3>On which road is the Coombe maternity hospital?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Rosary Road</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>South Circular Road</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Our Lady&#x27;s Road</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Cork Street</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: D.</strong> Cork Street</p>
+    <p class="expl" lang="en" data-lang="en">The Coombe maternity hospital is on Cork Street. It is near Dolphin&#x27;s Barn.</p>
+  </details>
+</article>
+<article class="q" id="q18" data-answer="1">
+  <p class="meta">Question 18 · Dublin transport hubs · Multiple choice</p>
+  <h3>Trains to Cork, Limerick, Galway and Waterford leave from which Dublin station?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Pearse</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Heuston</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Tara Street</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Connolly</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> Heuston</p>
+    <p class="expl" lang="en" data-lang="en">Heuston is the main station for the south and west: Cork, Limerick, Galway, Waterford, Kerry and Westport.</p>
+  </details>
+</article>
+<article class="q" id="q19" data-answer="2,3">
+  <p class="meta">Question 19 · Dublin transport hubs · Choose two</p>
+  <h3>Which two DART stations are next to Dún Laoghaire? Choose two.</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Booterstown</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Sydney Parade</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Salthill &amp; Monkstown</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Sandycove &amp; Glasthule</span></button></li><li><button type="button" class="opt" data-i="4"><span class="key">E</span><span>Killiney</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C and D.</strong> Salthill &amp; Monkstown; Sandycove &amp; Glasthule</p>
+    <p class="expl" lang="en" data-lang="en">Dún Laoghaire station sits between Salthill &amp; Monkstown to the north and Sandycove &amp; Glasthule to the south.</p>
+  </details>
+</article>
+<article class="q" id="q20" data-answer="2">
+  <p class="meta">Question 20 · Dublin landmarks and venues · Multiple choice</p>
+  <h3>On which street is the Aviva Stadium?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Bath Street</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>St Mary&#x27;s Road</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Lansdowne Road</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Irishtown Road</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> Lansdowne Road</p>
+    <p class="expl" lang="en" data-lang="en">The Aviva Stadium is on Lansdowne Road. It is beside the Lansdowne Road DART station.</p>
+  </details>
+</article>
+
+<section class="panel">
+  <h2>Want the full SPSV test practice?</h2>
+  <p><strong>SPSV Test Ireland: Taxi Prep</strong> has 809 original questions for both modules:</p>
+  <ul><li>Industry Knowledge mock: 54 questions in 54 minutes, 75% to pass</li><li>Dublin Area Knowledge mock: 36 questions in 36 minutes, 75% to pass</li><li>493 Industry Knowledge questions across every chapter of the manual</li><li>316 Dublin questions: streets, bridges, routes, hospitals, hotels, stations and venues</li><li>&quot;Choose two&quot; questions like the real test, every answer explained</li><li>Works offline, no account, no ads</li></ul>
+  <p>Free to try: 30 Industry Knowledge questions and a full mock test. Unlock everything with one payment of €9.99. No subscription.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.bevylabs.spsv_prep">Get it on Google Play</a>
+</section>
+
+<h2 id="sections">What the SPSV test covers</h2>
+<p>Industry Knowledge follows the chapters of the NTA&#x27;s SPSV manual. Area Knowledge asks about the county you choose when you book (the app covers Dublin):</p>
+<ol class="sections"><li>The SPSV industry</li><li>Driver licensing</li><li>Choosing a vehicle</li><li>Vehicle licensing</li><li>Working as an operator</li><li>Finding your way</li><li>Fares</li><li>Customer service</li><li>Your SPSV business</li><li>Staying safe</li><li>Dublin city centre streets</li><li>Dublin districts and routes</li><li>Dublin hospitals</li><li>Dublin hotels</li><li>Dublin transport hubs</li><li>Dublin landmarks and venues</li><li>Dublin colleges and shopping</li></ol>
+
+<h2 id="faq">SPSV test questions people ask</h2>
+<details class="faq"><summary>What is the SPSV Driver Entry Test?</summary><p>It is the test you pass to get a small public service vehicle (SPSV) driver licence in Ireland, for driving a taxi, hackney or limousine. It is run for the National Transport Authority (NTA) and has two modules: Industry Knowledge and Area Knowledge.</p></details><details class="faq"><summary>What is the SPSV test format?</summary><p>It is taken on a computer at an NTA test centre and costs €90. The Industry Knowledge module has 54 questions in 54 minutes, and the Area Knowledge module has 36 questions in 36 minutes on the county you choose when booking. You need 75% on each module. Questions are multiple choice, and some ask you to choose two correct answers.</p></details><details class="faq"><summary>How many people pass the SPSV test?</summary><p>Not many. The Irish Examiner reported NTA figures showing that only about 27% of full tests were passed in 2025. Practising with timed mock tests and going back over your wrong answers makes a real difference.</p></details><details class="faq"><summary>What happens if I fail one module?</summary><p>You only resit the module you failed, within 12 months. Check the NTA&#x27;s current rules when you book.</p></details><details class="faq"><summary>What does the Area Knowledge module ask about?</summary><p>Main streets and one-way systems, motorways and routes between towns, districts, hotels, hospitals, transport hubs, landmarks, sports and entertainment venues, colleges and shopping centres in the county you chose. The SPSV Test Ireland app covers Dublin.</p></details><details class="faq"><summary>Is there an SPSV practice app without a subscription?</summary><p>Yes. SPSV Test Ireland: Taxi Prep (by BevyLabs, Android) is free to try with 30 Industry Knowledge questions and a full mock test. One payment of €9.99 unlocks all 809 questions and unlimited mocks for both modules. No subscription, no ads, and it works offline.</p></details><details class="faq"><summary>Is this page or the app official NTA material?</summary><p>No. BevyLabs is independent and is not affiliated with, endorsed by or connected to the National Transport Authority (NTA). All questions are written by us. Always study the NTA&#x27;s official SPSV manual too.</p></details>
+
+<footer>
+  <p class="small">BevyLabs is independent and is not affiliated with, endorsed by or connected to the National Transport Authority (NTA). All questions and explanations are written by BevyLabs to help you learn the topics in the SPSV Driver Entry Test. Dublin questions use map data © OpenStreetMap contributors. Always study the NTA&#x27;s official SPSV manual too.</p>
+  <p class="small">Updated 2026-12-10 · <a href="../spsv_prep_privacy_policy.html">App privacy policy</a> · <a href="../">More apps by BevyLabs</a> · <a href="mailto:bevylabs@gmail.com">bevylabs@gmail.com</a></p>
+</footer>
+</main>
+<script>
+(function () {
+  var done = 0, right = 0, total = document.querySelectorAll('.q').length;
+  var score = document.getElementById('score');
+  document.querySelectorAll('.q').forEach(function (q) {
+    var answers = q.dataset.answer.split(',').map(Number);
+    var picks = [];
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var i = +b.dataset.i;
+        if (picks.indexOf(i) >= 0) return;
+        picks.push(i);
+        b.classList.add('picked');
+        if (picks.length < answers.length) return;
+        var ok = true;
+        q.querySelectorAll('.opt').forEach(function (o) {
+          var oi = +o.dataset.i;
+          o.disabled = true;
+          o.classList.remove('picked');
+          if (answers.indexOf(oi) >= 0) o.classList.add('right');
+          else if (picks.indexOf(oi) >= 0) { o.classList.add('wrong'); ok = false; }
+        });
+        if (ok) right++;
+        q.querySelector('.ans').open = true;
+        done++;
+        score.textContent = right + ' right out of ' + done + ' answered' + (done === total ? ' · all done!' : '');
+      });
+    });
+  });
+  var lang = document.getElementById('lang');
+  if (lang) lang.addEventListener('change', function () {
+    document.querySelectorAll('.expl').forEach(function (p) {
+      p.hidden = p.dataset.lang !== lang.value && p.dataset.lang !== 'en';
+    });
+  });
+})();
+</script>
+</body>
+</html>

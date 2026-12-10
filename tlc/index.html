@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free TLC Exam Practice Questions with Answers (NYC, 2026)</title>
+<meta name="description" content="20 free practice questions with answers for the NYC TLC driver license exam, the exam format, how to prepare, and a TLC exam prep app with no subscription.">
+<link rel="canonical" href="https://bevylabs.github.io/tlc/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free TLC exam practice questions with answers">
+<meta property="og:description" content="Try 20 TLC driver license exam questions for New York City taxi and for-hire drivers, with explanations in English, Spanish, Bengali, Urdu and Arabic.">
+<meta property="og:url" content="https://bevylabs.github.io/tlc/">
+<link rel="icon" href="../favicon.png">
+<style>
+:root {
+  --bg: #f6f7f6; --card: #ffffff; --ink: #1f2a29; --muted: #5b6b69; --line: #d9e0de;
+  --brand: #b45309; --brand-ink: #ffffff; --soft: #fdf3e3; --good: #15803d; --good-bg: #e7f6ec;
+  --bad: #b42318; --bad-bg: #fdecea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111615; --card: #1a201f; --ink: #e6efed; --muted: #9db0ad; --line: #2c3634;
+    --brand: #f59e0b; --brand-ink: #231503; --soft: #33260f; --good: #5fd28a; --good-bg: #16301f;
+    --bad: #ff8a80; --bad-bg: #3a1c1a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 0 16px 64px; }
+a { color: var(--brand); }
+header.hero { padding: 40px 0 8px; }
+.eyebrow { color: var(--brand); font-weight: 700; letter-spacing: .02em; margin: 0; }
+h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; margin: 8px 0 12px; }
+h2 { font-size: 24px; line-height: 1.25; margin: 48px 0 12px; }
+.lead { font-size: 19px; color: var(--muted); margin: 0 0 20px; }
+.cta { display: inline-block; background: var(--brand); color: var(--brand-ink); text-decoration: none;
+  font-weight: 700; padding: 12px 20px; border-radius: 12px; }
+.cta:hover { filter: brightness(1.08); }
+.small { font-size: 14px; color: var(--muted); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; padding: 0;
+  list-style: none; margin: 20px 0; }
+.facts li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.facts b { display: block; font-size: 22px; }
+.toolbar { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: 10px 0; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; }
+.toolbar label { font-size: 15px; color: var(--muted); }
+select { font: inherit; font-size: 15px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); }
+#score { font-weight: 700; }
+.q { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin: 16px 0; }
+.meta { margin: 0; font-size: 14px; color: var(--muted); }
+.q h3 { font-size: 19px; line-height: 1.4; margin: 6px 0 12px; }
+.gap { color: var(--brand); font-weight: 700; }
+.opts { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.opt { width: 100%; display: flex; gap: 12px; align-items: flex-start; text-align: left; font: inherit;
+  color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px 12px; cursor: pointer; }
+.opt:hover:not(:disabled) { border-color: var(--brand); }
+.opt:disabled { cursor: default; }
+.opt.picked { border-color: var(--brand); background: var(--soft); }
+.key { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--soft); color: var(--brand); font-weight: 700; font-size: 14px; }
+.opt.right { background: var(--good-bg); border-color: var(--good); }
+.opt.right .key { background: var(--good); color: var(--card); }
+.opt.wrong { background: var(--bad-bg); border-color: var(--bad); }
+.opt.wrong .key { background: var(--bad); color: var(--card); }
+.ans { margin-top: 12px; }
+.ans summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+.ans .right { margin: 10px 0 4px; }
+.expl { margin: 4px 0; }
+.expl[dir="rtl"] { text-align: right; font-size: 19px; }
+.panel { background: var(--soft); border-radius: 16px; padding: 20px; margin: 24px 0; }
+.panel h2 { margin-top: 0; }
+.panel ul { padding-left: 20px; }
+.faq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq p { margin: 8px 0 0; }
+ol.sections { columns: 2; column-gap: 24px; padding-left: 22px; }
+@media (max-width: 480px) { ol.sections { columns: 1; } }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the TLC driver license exam?", "acceptedAnswer": {"@type": "Answer", "text": "It is the test you take to get a New York City Taxi and Limousine Commission (TLC) Driver License, which you need to drive a yellow taxi, a green cab or a for-hire vehicle such as a rideshare, black car or livery. It covers TLC rules, passengers and fares, accessible service, safety, penalties and New York City geography."}}, {"@type": "Question", "name": "What is the TLC exam format?", "acceptedAnswer": {"@type": "Answer", "text": "It is 80 multiple-choice questions taken on a computer, with 2 hours to finish. You need 56 right answers (70%) to pass. You can take it in English, Spanish, Bengali or Urdu. Check the TLC website for the latest details before your exam."}}, {"@type": "Question", "name": "How should I prepare for the TLC exam?", "acceptedAnswer": {"@type": "Answer", "text": "Study one topic at a time and practise questions on it straight away. Spend extra time on Manhattan geography, bridges and airports, which many drivers find hardest. Once you are scoring well, take full timed mock tests (80 questions, 2 hours) and go back over every question you got wrong."}}, {"@type": "Question", "name": "Can I read the explanations in Spanish, Bengali, Urdu or Arabic?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The questions in the TLC Exam Prep app are in English, and every explanation can also be read in Spanish, Bengali, Urdu or Arabic, so you understand why an answer is right."}}, {"@type": "Question", "name": "Is there a TLC exam practice app without a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. TLC Exam Prep: NYC Taxi Test (by BevyLabs, Android) is free to try with 30 practice questions, the topic 1 study notes and a full mock test. One payment of $9.99 unlocks all 542 questions, every mock test and all study notes for good. No subscription, no ads, and it works offline."}}, {"@type": "Question", "name": "Is this page or the app official TLC material?", "acceptedAnswer": {"@type": "Answer", "text": "No. BevyLabs is independent and is not affiliated with, endorsed by or connected to the New York City Taxi and Limousine Commission or any government agency. All questions are written by us. Always read the official TLC driver study guide and TLC Rules too."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "TLC Exam Prep: NYC Taxi Test", "operatingSystem": "Android", "applicationCategory": "EducationalApplication", "url": "https://play.google.com/store/apps/details?id=com.bevylabs.tlc_prep", "installUrl": "https://play.google.com/store/apps/details?id=com.bevylabs.tlc_prep", "description": "TLC driver license exam practice for New York City taxi and for-hire drivers: 542 questions, 80-question mock tests and explanations in English, Spanish, Bengali, Urdu and Arabic. Free to try; one-time $9.99 unlock, no subscription.", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free version"}, {"@type": "Offer", "price": "9.99", "priceCurrency": "USD", "name": "Full unlock (one-time)"}], "publisher": {"@type": "Organization", "name": "BevyLabs", "url": "https://bevylabs.github.io/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Quiz", "name": "Free TLC driver license exam practice questions", "about": "NYC Taxi and Limousine Commission (TLC) driver license exam", "educationalLevel": "New York City TLC driver license applicants", "hasPart": [{"@type": "Question", "name": "JFK, LaGuardia and Newark airports are operated by which agency?", "acceptedAnswer": {"@type": "Answer", "text": "The Port Authority of New York and New Jersey"}}, {"@type": "Question", "name": "Who must you have a license from before the TLC will issue you a TLC Driver License?", "acceptedAnswer": {"@type": "Answer", "text": "The New York State DMV (or an equivalent out-of-state chauffeur's license)"}}, {"@type": "Question", "name": "A green taxi is also called what?", "acceptedAnswer": {"@type": "Answer", "text": "A street hail livery (SHL) or Boro Taxi"}}, {"@type": "Question", "name": "What must you never do to the in-vehicle camera system (IVCS) footage?", "acceptedAnswer": {"@type": "Answer", "text": "Delete or change it in any way"}}, {"@type": "Question", "name": "What is the most time you may spend transporting passengers in any 24 hours?", "acceptedAnswer": {"@type": "Answer", "text": "10 hours"}}, {"@type": "Question", "name": "May you smoke in your TLC vehicle between trips?", "acceptedAnswer": {"@type": "Answer", "text": "No, never"}}, {"@type": "Question", "name": "May you require a passenger with a disability to bring an attendant?", "acceptedAnswer": {"@type": "Answer", "text": "No"}}, {"@type": "Question", "name": "Someone tries to hail an FHV on the street. What should the driver do?", "acceptedAnswer": {"@type": "Answer", "text": "Decline: FHVs can only take pre-arranged trips"}}, {"@type": "Question", "name": "You've accepted an accessible dispatch. On the way, someone hails you. May you take them first?", "acceptedAnswer": {"@type": "Answer", "text": "No, pick up the dispatched passenger first"}}, {"@type": "Question", "name": "How should a wheelchair be secured before the meter starts?", "acceptedAnswer": {"@type": "Answer", "text": "With the four-point securement system"}}, {"@type": "Question", "name": "A friend asks to borrow your TLC license and app login for a shift. What is the penalty if you allow it?", "acceptedAnswer": {"@type": "Answer", "text": "A $10,000 fine and revocation"}}, {"@type": "Question", "name": "A public servant asks you for money to make a ticket go away. What must you do?", "acceptedAnswer": {"@type": "Answer", "text": "Report it immediately to the TLC and the NYC Department of Investigation"}}, {"@type": "Question", "name": "Compared with right turns, how much more likely are left turns to kill or seriously injure a pedestrian?", "acceptedAnswer": {"@type": "Answer", "text": "About three times"}}, {"@type": "Question", "name": "Can you turn right on a red light in New York City?", "acceptedAnswer": {"@type": "Answer", "text": "No, unless a sign allows it"}}, {"@type": "Question", "name": "When are TLC fines due?", "acceptedAnswer": {"@type": "Answer", "text": "Within 30 days of being found guilty"}}, {"@type": "Question", "name": "One incident leads to three violations. How are they counted for the Persistent Violator Program?", "acceptedAnswer": {"@type": "Answer", "text": "Only the single violation with the highest points counts"}}, {"@type": "Question", "name": "Which way does First Avenue run?", "acceptedAnswer": {"@type": "Answer", "text": "North (uptown)"}}, {"@type": "Question", "name": "Which Manhattan avenue carries traffic in both directions?", "acceptedAnswer": {"@type": "Answer", "text": "Park Avenue"}}, {"@type": "Question", "name": "Which borough is the only one on the mainland of the United States?", "acceptedAnswer": {"@type": "Answer", "text": "The Bronx"}}, {"@type": "Question", "name": "Flatbush Avenue runs from which bridge to which bridge?", "acceptedAnswer": {"@type": "Answer", "text": "Starting at the Manhattan Bridge and ending at the Marine Parkway Bridge"}}]}</script>
+</head>
+<body>
+<main>
+<header class="hero">
+  <p class="eyebrow">TLC driver license exam · New York City taxi and for-hire</p>
+  <h1>Free TLC exam practice questions with answers</h1>
+  <p class="lead">20 questions like the real TLC driver license exam, each with a clear explanation, in English, Spanish, Bengali, Urdu or Arabic. Tap an answer to check it.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.bevylabs.tlc_prep">Get all 542 questions on Android</a>
+  <p class="small">From the TLC Exam Prep app by BevyLabs. Free to try, then $9.99 once. No subscription.</p>
+</header>
+
+<ul class="facts" aria-label="The test at a glance"><li><b>80</b>multiple-choice questions</li><li><b>2 hours</b>to finish</li><li><b>70%</b>needed to pass (56 right)</li><li><b>4</b>exam languages: English, Spanish, Bengali, Urdu</li></ul>
+<p class="small">Check the <a href="https://www.nyc.gov/site/tlc/drivers/tlc-driver-license-ed-requirements.page">TLC's driver license requirements</a> before your exam.</p>
+
+<h2 id="questions">TLC exam practice questions</h2>
+<div class="toolbar">
+  <label>Explanations in <select id="lang"><option value="en">English</option><option value="es">Español</option><option value="bn">বাংলা</option><option value="ur">اردو</option><option value="ar">العربية</option></select></label>
+  <span id="score" aria-live="polite">0 of 20 answered</span>
+</div>
+
+<article class="q" id="q1" data-answer="2">
+  <p class="meta">Question 1 · Agencies and licensing · Multiple choice</p>
+  <h3>JFK, LaGuardia and Newark airports are operated by which agency?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>The TLC</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>The NYC Department of Transportation</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>The Port Authority of New York and New Jersey</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>OATH</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> The Port Authority of New York and New Jersey</p>
+    <p class="expl" lang="en" data-lang="en">All three airports are run by the Port Authority of New York and New Jersey.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Los tres aeropuertos son administrados por la Autoridad Portuaria de New York y New Jersey.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>তিনটি বিমানবন্দরই Port Authority of New York and New Jersey দ্বারা পরিচালিত হয়।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>تینوں ہوائی اڈے New York اور New Jersey کی پورٹ اتھارٹی چلاتی ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>تُدار المطارات الثلاثة جميعها من قِبل هيئة موانئ New York وNew Jersey.</p>
+  </details>
+</article>
+<article class="q" id="q2" data-answer="2">
+  <p class="meta">Question 2 · Agencies and licensing · Multiple choice</p>
+  <h3>Who must you have a license from before the TLC will issue you a TLC Driver License?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>The Port Authority</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>OATH</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>The New York State DMV (or an equivalent out-of-state chauffeur&#x27;s license)</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Your for-hire base</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> The New York State DMV (or an equivalent out-of-state chauffeur&#x27;s license)</p>
+    <p class="expl" lang="en" data-lang="en">A valid chauffeur&#x27;s license comes first. Most drivers get a Class E license from the New York State DMV.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Primero se necesita una licencia de chofer vigente. La mayoría de los conductores obtienen una licencia Clase E del DMV del estado de New York.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>সবার আগে একটি বৈধ শফার লাইসেন্স প্রয়োজন। বেশিরভাগ ড্রাইভার New York State DMV থেকে Class E লাইসেন্স নেন।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>سب سے پہلے ایک کارآمد شوفر لائسنس ضروری ہے۔ زیادہ تر ڈرائیور New York State کے DMV سے Class E لائسنس حاصل کرتے ہیں۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>تأتي رخصة السائق المحترف السارية أولاً، ويحصل معظم السائقين على رخصة Class E من إدارة DMV في New York State.</p>
+  </details>
+</article>
+<article class="q" id="q3" data-answer="2">
+  <p class="meta">Question 3 · Vehicles and fares · Multiple choice</p>
+  <h3>A green taxi is also called what?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>A medallion cab</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>A black car</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>A street hail livery (SHL) or Boro Taxi</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>A luxury limousine</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> A street hail livery (SHL) or Boro Taxi</p>
+    <p class="expl" lang="en" data-lang="en">Green taxis are street hail liveries, often called Boro Taxis. They have their own SHL license plates.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Los taxis verdes son taxis de parada en la calle, a menudo llamados Boro Taxis. Tienen sus propias placas SHL.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>সবুজ ট্যাক্সিগুলো হলো স্ট্রিট হেইল লিভারি, যেগুলোকে প্রায়ই Boro Taxis বলা হয়। এগুলোর নিজস্ব SHL লাইসেন্স প্লেট থাকে।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>سبز ٹیکسیاں اسٹریٹ ہیل لیوریز ہیں، جنہیں اکثر بورو ٹیکسیاں کہا جاتا ہے۔ ان کی اپنی مخصوص SHL لائسنس پلیٹیں ہوتی ہیں۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>سيارات الأجرة الخضراء هي سيارات أجرة يتم استدعاؤها من الشارع، وتُسمى غالباً Boro Taxis، ولها لوحات ترخيص SHL خاصة بها.</p>
+  </details>
+</article>
+<article class="q" id="q4" data-answer="3">
+  <p class="meta">Question 4 · Vehicles and fares · Multiple choice</p>
+  <h3>What must you never do to the in-vehicle camera system (IVCS) footage?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Let the TLC view it</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Keep it running</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Let your fleet store it</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Delete or change it in any way</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: D.</strong> Delete or change it in any way</p>
+    <p class="expl" lang="en" data-lang="en">Deleting or altering IVCS images or video brings a fine and a suspension of 5 to 30 days.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Borrar o alterar imágenes o videos del IVCS conlleva una multa y una suspensión de 5 a 30 días.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>IVCS-এর ছবি বা ভিডিও মুছে ফেললে বা পরিবর্তন করলে জরিমানা এবং 5 থেকে 30 দিনের সাময়িক স্থগিতাদেশ দেওয়া হয়।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>IVCS کی تصاویر یا ویڈیو کو مٹانے یا ان میں ردوبدل کرنے پر جرمانہ اور 5 سے 30 دن کی معطلی ہوتی ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>يؤدي حذف أو تعديل صور أو مقاطع فيديو نظام IVCS إلى فرض غرامة وتعليق الرخصة لمدة تتراوح بين 5 و30 يوماً.</p>
+  </details>
+</article>
+<article class="q" id="q5" data-answer="2">
+  <p class="meta">Question 5 · Passengers and trips · Multiple choice</p>
+  <h3>What is the most time you may spend transporting passengers in any 24 hours?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>12 hours</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>14 hours</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>10 hours</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>8 hours</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> 10 hours</p>
+    <p class="expl" lang="en" data-lang="en">The daily limit is 10 hours of carrying passengers in any 24-hour period.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>El límite diario es de 10 horas transportando pasajeros en cualquier período de 24 horas.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>যেকোনো 24 ঘণ্টা সময়ের মধ্যে যাত্রী বহনের দৈনিক সীমা হলো 10 ঘণ্টা।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>روزانہ کی حد کسی بھی 24 گھنٹے کی مدت میں 10 گھنٹے تک مسافر لے جانے کی ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>الحد الأقصى اليومي هو 10 ساعات من نقل الركاب خلال أي فترة مدتها 24 ساعة.</p>
+  </details>
+</article>
+<article class="q" id="q6" data-answer="0">
+  <p class="meta">Question 6 · Passengers and trips · Multiple choice</p>
+  <h3>May you smoke in your TLC vehicle between trips?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>No, never</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Yes, if no passenger is inside</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Yes, e-cigarettes only</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Yes, with the windows open</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: A.</strong> No, never</p>
+    <p class="expl" lang="en" data-lang="en">Drivers must not smoke in the vehicle at all.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Los conductores no deben fumar en el vehículo bajo ninguna circunstancia.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>ড্রাইভাররা গাড়ির ভেতরে মোটেও ধূমপান করতে পারবেন না।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>ڈرائیوروں کو گاڑی میں ہرگز سگریٹ نوشی نہیں کرنی چاہیے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>يجب على السائقين عدم التدخين في المركبة إطلاقًا.</p>
+  </details>
+</article>
+<article class="q" id="q7" data-answer="3">
+  <p class="meta">Question 7 · Customer service · Multiple choice</p>
+  <h3>May you require a passenger with a disability to bring an attendant?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Yes, always</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Yes, at night</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Yes, if they use a wheelchair</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>No</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: D.</strong> No</p>
+    <p class="expl" lang="en" data-lang="en">A passenger with a disability decides for themselves whether to bring an attendant.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Un pasajero con una discapacidad decide por sí mismo si lleva un asistente.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>সাথে কোনো সহায়ক ব্যক্তি আনবেন কি না, সেই সিদ্ধান্ত একজন প্রতিবন্ধী যাত্রী নিজেই নেন।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>معذوری کا شکار مسافر خود فیصلہ کرتا ہے کہ وہ اپنے ساتھ مددگار لائے یا نہیں۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>يقرر الراكب من ذوي الإعاقة بنفسه ما إذا كان سيصطحب مرافقًا.</p>
+  </details>
+</article>
+<article class="q" id="q8" data-answer="2">
+  <p class="meta">Question 8 · Customer service · Multiple choice</p>
+  <h3>Someone tries to hail an FHV on the street. What should the driver do?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Take them if the base agrees later</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Take them if it&#x27;s late</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Decline: FHVs can only take pre-arranged trips</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Take them if they pay cash</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> Decline: FHVs can only take pre-arranged trips</p>
+    <p class="expl" lang="en" data-lang="en">FHVs may refuse street hails, and in fact must not accept them.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Los FHV pueden rechazar paradas en la calle y, de hecho, no deben aceptarlas.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>FHV গাড়িগুলো স্ট্রিট হেইল প্রত্যাখ্যান করতে পারে, এবং বস্তুত সেগুলো গ্রহণ করাই নিষিদ্ধ।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>FHV گاڑیاں سڑک سے اشارے والی سواریوں کو انکار کر سکتی ہیں، اور درحقیقت انہیں ایسی سواریاں قبول کرنی ہی نہیں چاہئیں۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>يجوز لمركبات FHV رفض طلبات الاستيقاف من الشارع، بل يجب عليها عدم قبولها.</p>
+  </details>
+</article>
+<article class="q" id="q9" data-answer="3">
+  <p class="meta">Question 9 · Accessible service · Multiple choice</p>
+  <h3>You&#x27;ve accepted an accessible dispatch. On the way, someone hails you. May you take them first?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Yes, if it&#x27;s quick</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Yes, through an E-Hail app</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Yes, if they&#x27;re going the same way</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>No, pick up the dispatched passenger first</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: D.</strong> No, pick up the dispatched passenger first</p>
+    <p class="expl" lang="en" data-lang="en">After accepting a dispatch you must not take any other passenger, including an E-Hail, until the dispatched passenger is on board.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Después de aceptar un despacho, no debe recoger a ningún otro pasajero, incluido un E-Hail, hasta que el pasajero despachado esté a bordo.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>ডিসপ্যাচ গ্রহণ করার পর ডিসপ্যাচকৃত যাত্রী গাড়িতে না ওঠা পর্যন্ত E-Hail-সহ অন্য কোনো যাত্রী নেওয়া যাবে না।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>ڈسپیچ قبول کرنے کے بعد، جب تک ڈسپیچ والا مسافر سوار نہ ہو جائے، آپ کو E-Hail سمیت کوئی اور مسافر نہیں بٹھانا چاہیے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>بعد قبول طلب إرسال، يجب ألا تقلَّ أي راكب آخر، بما في ذلك عبر E-Hail، حتى يصعد الراكب المرسَل إليه على متن المركبة.</p>
+  </details>
+</article>
+<article class="q" id="q10" data-answer="1">
+  <p class="meta">Question 10 · Accessible service · Multiple choice</p>
+  <h3>How should a wheelchair be secured before the meter starts?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>With one strap</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>With the four-point securement system</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>By the passenger holding a handle</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>It doesn&#x27;t need securing</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> With the four-point securement system</p>
+    <p class="expl" lang="en" data-lang="en">Secure the wheelchair with the four-point system, as taught in training, before turning on the meter.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Asegure la silla de ruedas con el sistema de cuatro puntos, como se enseña en la capacitación, antes de encender el taxímetro.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>মিটার চালু করার আগে প্রশিক্ষণে শেখানো নিয়ম অনুযায়ী ফোর-পয়েন্ট সিস্টেম দিয়ে হুইলচেয়ারটি সুরক্ষিতভাবে আটকান।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>میٹر آن کرنے سے پہلے، ٹریننگ میں سکھائے گئے طریقے کے مطابق وہیل چیئر کو چار نکاتی سسٹم سے محفوظ طریقے سے باندھیں۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>ثبِّت الكرسي المتحرك باستخدام نظام التثبيت رباعي النقاط، كما تعلمت في التدريب، قبل تشغيل العداد.</p>
+  </details>
+</article>
+<article class="q" id="q11" data-answer="0">
+  <p class="meta">Question 11 · Proper conduct · Multiple choice</p>
+  <h3>A friend asks to borrow your TLC license and app login for a shift. What is the penalty if you allow it?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>A $10,000 fine and revocation</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>A $50 fine</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Nothing if they&#x27;re a good driver</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>A warning</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: A.</strong> A $10,000 fine and revocation</p>
+    <p class="expl" lang="en" data-lang="en">Letting someone else use your TLC license or Technology System login, or using someone else&#x27;s, costs $10,000 and your license.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Permitir que otra persona use su licencia de la TLC o su inicio de sesión del Sistema Tecnológico, o usar los de otra persona, cuesta $10,000 y su licencia.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>অন্য কাউকে আপনার TLC লাইসেন্স বা টেকনোলজি সিস্টেম লগইন ব্যবহার করতে দিলে, অথবা অন্য কারোটি ব্যবহার করলে $10,000 জরিমানা এবং লাইসেন্স বাতিল হয়।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>کسی دوسرے کو اپنا TLC لائسنس یا ٹیکنالوجی سسٹم لاگ اِن استعمال کرنے دینا، یا کسی دوسرے کا استعمال کرنا، $10,000 جرمانے اور آپ کے لائسنس کے خاتمے کا باعث بنتا ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>السماح لشخص آخر باستخدام رخصة TLC الخاصة بك أو بيانات الدخول إلى النظام التقني، أو استخدام ما يخص شخصاً آخر، يكلّفك $10,000 وفقدان رخصتك.</p>
+  </details>
+</article>
+<article class="q" id="q12" data-answer="1">
+  <p class="meta">Question 12 · Proper conduct · Multiple choice</p>
+  <h3>A public servant asks you for money to make a ticket go away. What must you do?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Pay it</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Report it immediately to the TLC and the NYC Department of Investigation</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Ignore it</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Negotiate a lower amount</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> Report it immediately to the TLC and the NYC Department of Investigation</p>
+    <p class="expl" lang="en" data-lang="en">Any request for a gift or bribe by TLC staff or another public servant must be reported right away to the TLC and DOI.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Cualquier solicitud de regalo o soborno por parte del personal de la TLC o de otro servidor público debe reportarse de inmediato a la TLC y al DOI.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>TLC কর্মী বা অন্য কোনো সরকারি কর্মচারী উপহার বা ঘুষ চাইলে তা সাথে সাথে TLC এবং DOI-কে জানাতে হবে।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>TLC کے عملے یا کسی دوسرے سرکاری ملازم کی طرف سے تحفے یا رشوت کے کسی بھی مطالبے کی اطلاع فوراً TLC اور DOI کو دینی ضروری ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>يجب الإبلاغ فوراً إلى TLC وDOI عن أي طلب لهدية أو رشوة من قِبل موظفي TLC أو أي موظف عام آخر.</p>
+  </details>
+</article>
+<article class="q" id="q13" data-answer="2">
+  <p class="meta">Question 13 · Vision Zero safety · Multiple choice</p>
+  <h3>Compared with right turns, how much more likely are left turns to kill or seriously injure a pedestrian?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>About the same</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Half as likely</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>About three times</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Ten times</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> About three times</p>
+    <p class="expl" lang="en" data-lang="en">A left turn is roughly three times as dangerous to people on foot as a right turn.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Un giro a la izquierda es aproximadamente tres veces más peligroso para las personas a pie que un giro a la derecha.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>পায়ে হাঁটা মানুষদের জন্য ডান দিকে মোড় নেওয়ার চেয়ে বাম দিকে মোড় নেওয়া প্রায় তিন গুণ বেশি বিপজ্জনক।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>پیدل چلنے والوں کے لیے بائیں مڑنا دائیں مڑنے کے مقابلے میں تقریباً تین گنا زیادہ خطرناک ہوتا ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>يُعدّ الانعطاف يساراً أخطر بنحو ثلاث مرات على المشاة مقارنة بالانعطاف يميناً.</p>
+  </details>
+</article>
+<article class="q" id="q14" data-answer="1">
+  <p class="meta">Question 14 · Vision Zero safety · Multiple choice</p>
+  <h3>Can you turn right on a red light in New York City?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Yes, at night</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>No, unless a sign allows it</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Yes, after stopping</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Yes, if no one is crossing</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> No, unless a sign allows it</p>
+    <p class="expl" lang="en" data-lang="en">Turning on red is illegal in NYC unless a sign says it is allowed.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Girar con luz roja es ilegal en NYC, a menos que un letrero indique que está permitido.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>কোনো সাইনে অনুমতি দেওয়া না থাকলে NYC-তে লাল বাতিতে মোড় নেওয়া বেআইনি।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>NYC میں سرخ بتی پر مڑنا غیر قانونی ہے جب تک کہ کسی سائن بورڈ پر اس کی اجازت نہ لکھی ہو۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>الانعطاف عند الإشارة الحمراء غير قانوني في NYC ما لم توجد لافتة تسمح بذلك.</p>
+  </details>
+</article>
+<article class="q" id="q15" data-answer="1">
+  <p class="meta">Question 15 · Penalties and points · Multiple choice</p>
+  <h3>When are TLC fines due?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>At renewal</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Within 30 days of being found guilty</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Within 1 year</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Within 72 hours</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> Within 30 days of being found guilty</p>
+    <p class="expl" lang="en" data-lang="en">Pay within 30 days of being found guilty. A timely appeal moves the deadline to 30 days after the appeal is decided.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Pague dentro de los 30 días posteriores a ser declarado culpable. Una apelación presentada a tiempo mueve la fecha límite a 30 días después de que se decida la apelación.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>দোষী সাব্যস্ত হওয়ার 30 দিনের মধ্যে জরিমানা পরিশোধ করুন। সময়মতো আপিল করলে পরিশোধের শেষ সময় আপিলের সিদ্ধান্ত হওয়ার পর 30 দিন পর্যন্ত পিছিয়ে যায়।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>قصوروار قرار پانے کے 30 دنوں کے اندر ادائیگی کریں۔ بروقت اپیل کرنے سے آخری تاریخ اپیل کے فیصلے کے بعد 30 دن تک آگے بڑھ جاتی ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>ادفع خلال 30 يوماً من ثبوت الإدانة. وتقديم استئناف في موعده ينقل الموعد النهائي إلى 30 يوماً بعد البت في الاستئناف.</p>
+  </details>
+</article>
+<article class="q" id="q16" data-answer="3">
+  <p class="meta">Question 16 · Penalties and points · Multiple choice</p>
+  <h3>One incident leads to three violations. How are they counted for the Persistent Violator Program?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>None count</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>All three are added</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>The lowest one counts</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Only the single violation with the highest points counts</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: D.</strong> Only the single violation with the highest points counts</p>
+    <p class="expl" lang="en" data-lang="en">For multiple violations from one incident, only the violation with the highest point total counts toward the program.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Si hay múltiples infracciones de un mismo incidente, solo la infracción con el mayor puntaje cuenta para el programa.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>একটি ঘটনায় একাধিক নিয়ম লঙ্ঘন হলে কেবল সর্বোচ্চ পয়েন্টযুক্ত লঙ্ঘনটিই প্রোগ্রামের হিসাবে ধরা হয়।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>ایک ہی واقعے میں ایک سے زیادہ خلاف ورزیوں کی صورت میں، پروگرام کے لیے صرف سب سے زیادہ پوائنٹس والی خلاف ورزی شمار ہوتی ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>في حال تعدد المخالفات الناتجة عن واقعة واحدة، تُحتسب في البرنامج فقط المخالفة ذات عدد النقاط الأعلى.</p>
+  </details>
+</article>
+<article class="q" id="q17" data-answer="2">
+  <p class="meta">Question 17 · Manhattan geography · Multiple choice</p>
+  <h3>Which way does First Avenue run?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Both ways</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>South (downtown)</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>North (uptown)</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>East</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> North (uptown)</p>
+    <p class="expl" lang="en" data-lang="en">First Avenue is one-way northbound. Northbound avenues include 1st, 3rd, Madison, 6th, 8th and 10th.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>First Avenue es de un solo sentido hacia el norte. Las avenidas con dirección al norte incluyen 1st, 3rd, Madison, 6th, 8th y 10th.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>First Avenue উত্তরমুখী একমুখী রাস্তা। উত্তরমুখী অ্যাভিনিউগুলোর মধ্যে রয়েছে 1st, 3rd, Madison, 6th, 8th এবং 10th।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>First Avenue شمال کی طرف یک طرفہ ہے۔ شمال کی طرف جانے والے ایونیوز میں 1st، 3rd، Madison، 6th، 8th اور 10th شامل ہیں۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>تتجه First Avenue في اتجاه واحد نحو الشمال. وتشمل الجادات المتجهة شمالاً: 1st و3rd وMadison و6th و8th و10th.</p>
+  </details>
+</article>
+<article class="q" id="q18" data-answer="2">
+  <p class="meta">Question 18 · Manhattan geography · Multiple choice</p>
+  <h3>Which Manhattan avenue carries traffic in both directions?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>Lexington Avenue</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Madison Avenue</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Park Avenue</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Fifth Avenue</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: C.</strong> Park Avenue</p>
+    <p class="expl" lang="en" data-lang="en">Park Avenue is two-way, running both north and south.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Park Avenue es de doble sentido y corre tanto hacia el norte como hacia el sur.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>Park Avenue দ্বিমুখী রাস্তা, যা উত্তর ও দক্ষিণ উভয় দিকেই চলে।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>Park Avenue دو طرفہ ہے، جو شمال اور جنوب دونوں سمتوں میں چلتا ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>تسير الحركة في Park Avenue بالاتجاهين، شمالاً وجنوباً.</p>
+  </details>
+</article>
+<article class="q" id="q19" data-answer="0">
+  <p class="meta">Question 19 · Boroughs, bridges and airports · Multiple choice</p>
+  <h3>Which borough is the only one on the mainland of the United States?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>The Bronx</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Queens</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>Brooklyn</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>Staten Island</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: A.</strong> The Bronx</p>
+    <p class="expl" lang="en" data-lang="en">The Bronx is connected to the mainland. Manhattan and Staten Island are islands, and Brooklyn and Queens are on Long Island.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>El Bronx está conectado a tierra firme. Manhattan y Staten Island son islas, y Brooklyn y Queens están en Long Island.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>Bronx মূল ভূখণ্ডের সাথে যুক্ত। Manhattan ও Staten Island হলো দ্বীপ, এবং Brooklyn ও Queens অবস্থিত Long Island-এ।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>the Bronx خشکی (مین لینڈ) سے جڑا ہوا ہے۔ Manhattan اور Staten Island جزیرے ہیں، اور Brooklyn اور Queens، Long Island پر ہیں۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>the Bronx متصل باليابسة. Manhattan وStaten Island جزيرتان، وBrooklyn وQueens تقعان على Long Island.</p>
+  </details>
+</article>
+<article class="q" id="q20" data-answer="1">
+  <p class="meta">Question 20 · Boroughs, bridges and airports · Multiple choice</p>
+  <h3>Flatbush Avenue runs from which bridge to which bridge?</h3>
+  <ol class="opts"><li><button type="button" class="opt" data-i="0"><span class="key">A</span><span>From the Brooklyn Bridge to the Verrazzano</span></button></li><li><button type="button" class="opt" data-i="1"><span class="key">B</span><span>Starting at the Manhattan Bridge and ending at the Marine Parkway Bridge</span></button></li><li><button type="button" class="opt" data-i="2"><span class="key">C</span><span>From the Williamsburg Bridge to the Pulaski Bridge</span></button></li><li><button type="button" class="opt" data-i="3"><span class="key">D</span><span>From the GWB to the RFK Bridge</span></button></li></ol>
+  <details class="ans">
+    <summary>Show answer</summary>
+    <p class="right"><strong>Answer: B.</strong> Starting at the Manhattan Bridge and ending at the Marine Parkway Bridge</p>
+    <p class="expl" lang="en" data-lang="en">Flatbush Avenue crosses Brooklyn from the Manhattan Bridge down to the Marine Parkway Bridge.</p><p class="expl" lang="es" dir="ltr" data-lang="es" hidden>Flatbush Avenue cruza Brooklyn desde el Manhattan Bridge hasta el Marine Parkway Bridge.</p><p class="expl" lang="bn" dir="ltr" data-lang="bn" hidden>Flatbush Avenue চলে গেছে Manhattan Bridge থেকে Brooklyn পার হয়ে নিচে Marine Parkway Bridge পর্যন্ত।</p><p class="expl" lang="ur" dir="rtl" data-lang="ur" hidden>Flatbush Avenue، Manhattan Bridge سے نیچے Marine Parkway Bridge تک Brooklyn کو پار کرتی ہے۔</p><p class="expl" lang="ar" dir="rtl" data-lang="ar" hidden>يعبر Flatbush Avenue حي Brooklyn من Manhattan Bridge جنوبًا حتى Marine Parkway Bridge.</p>
+  </details>
+</article>
+
+<section class="panel">
+  <h2>Want the full TLC exam practice?</h2>
+  <p><strong>TLC Exam Prep: NYC Taxi Test</strong> has 542 original questions across all 10 topics of the exam:</p>
+  <ul><li>Full mock tests in the exam format: 80 questions, 2 hours, 70% to pass</li><li>Practice by topic, with short study notes in plain English</li><li>Every explanation in English, Spanish, Bengali, Urdu and Arabic</li><li>Manhattan avenues, highway exits, bridges, tunnels and airport routes</li><li>Review brings back the questions you got wrong until you know them</li><li>Works offline, no account, no ads</li></ul>
+  <p>Free to try: 30 questions, the topic 1 notes and a full mock test. Unlock everything with one payment of $9.99. No subscription.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.bevylabs.tlc_prep">Get it on Google Play</a>
+</section>
+
+<h2 id="sections">What the TLC exam covers</h2>
+<p>The app follows the 10 topics of the TLC driver education course and exam:</p>
+<ol class="sections"><li>Agencies and licensing</li><li>Vehicles and fares</li><li>Passengers and trips</li><li>Customer service</li><li>Accessible service</li><li>Proper conduct</li><li>Vision Zero safety</li><li>Penalties and points</li><li>Manhattan geography</li><li>Boroughs, bridges and airports</li></ol>
+
+<h2 id="faq">TLC exam questions people ask</h2>
+<details class="faq"><summary>What is the TLC driver license exam?</summary><p>It is the test you take to get a New York City Taxi and Limousine Commission (TLC) Driver License, which you need to drive a yellow taxi, a green cab or a for-hire vehicle such as a rideshare, black car or livery. It covers TLC rules, passengers and fares, accessible service, safety, penalties and New York City geography.</p></details><details class="faq"><summary>What is the TLC exam format?</summary><p>It is 80 multiple-choice questions taken on a computer, with 2 hours to finish. You need 56 right answers (70%) to pass. You can take it in English, Spanish, Bengali or Urdu. Check the TLC website for the latest details before your exam.</p></details><details class="faq"><summary>How should I prepare for the TLC exam?</summary><p>Study one topic at a time and practise questions on it straight away. Spend extra time on Manhattan geography, bridges and airports, which many drivers find hardest. Once you are scoring well, take full timed mock tests (80 questions, 2 hours) and go back over every question you got wrong.</p></details><details class="faq"><summary>Can I read the explanations in Spanish, Bengali, Urdu or Arabic?</summary><p>Yes. The questions in the TLC Exam Prep app are in English, and every explanation can also be read in Spanish, Bengali, Urdu or Arabic, so you understand why an answer is right.</p></details><details class="faq"><summary>Is there a TLC exam practice app without a subscription?</summary><p>Yes. TLC Exam Prep: NYC Taxi Test (by BevyLabs, Android) is free to try with 30 practice questions, the topic 1 study notes and a full mock test. One payment of $9.99 unlocks all 542 questions, every mock test and all study notes for good. No subscription, no ads, and it works offline.</p></details><details class="faq"><summary>Is this page or the app official TLC material?</summary><p>No. BevyLabs is independent and is not affiliated with, endorsed by or connected to the New York City Taxi and Limousine Commission or any government agency. All questions are written by us. Always read the official TLC driver study guide and TLC Rules too.</p></details>
+
+<footer>
+  <p class="small">BevyLabs is independent and is not affiliated with, endorsed by or connected to the New York City Taxi and Limousine Commission (TLC) or any government agency. All questions and explanations are written by BevyLabs to help you learn the topics in the TLC exam. Always read the official TLC driver study guide and TLC Rules too.</p>
+  <p class="small">Updated 2026-12-10 · <a href="../tlc_prep_privacy_policy.html">App privacy policy</a> · <a href="../">More apps by BevyLabs</a> · <a href="mailto:bevylabs@gmail.com">bevylabs@gmail.com</a></p>
+</footer>
+</main>
+<script>
+(function () {
+  var done = 0, right = 0, total = document.querySelectorAll('.q').length;
+  var score = document.getElementById('score');
+  document.querySelectorAll('.q').forEach(function (q) {
+    var answers = q.dataset.answer.split(',').map(Number);
+    var picks = [];
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var i = +b.dataset.i;
+        if (picks.indexOf(i) >= 0) return;
+        picks.push(i);
+        b.classList.add('picked');
+        if (picks.length < answers.length) return;
+        var ok = true;
+        q.querySelectorAll('.opt').forEach(function (o) {
+          var oi = +o.dataset.i;
+          o.disabled = true;
+          o.classList.remove('picked');
+          if (answers.indexOf(oi) >= 0) o.classList.add('right');
+          else if (picks.indexOf(oi) >= 0) { o.classList.add('wrong'); ok = false; }
+        });
+        if (ok) right++;
+        q.querySelector('.ans').open = true;
+        done++;
+        score.textContent = right + ' right out of ' + done + ' answered' + (done === total ? ' · all done!' : '');
+      });
+    });
+  });
+  var lang = document.getElementById('lang');
+  if (lang) lang.addEventListener('change', function () {
+    document.querySelectorAll('.expl').forEach(function (p) {
+      p.hidden = p.dataset.lang !== lang.value && p.dataset.lang !== 'en';
+    });
+  });
+})();
+</script>
+</body>
+</html>
